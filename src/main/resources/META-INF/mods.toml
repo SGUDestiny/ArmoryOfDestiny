@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[46,)"
-license="GNU General Public License 3 (GPLv3)"
+license="PolyForm Strict 1.0.0"
 
 [[mods]]
 modId="armoryofdestiny"
